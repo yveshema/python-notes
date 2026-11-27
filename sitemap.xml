@@ -34,19 +34,10 @@
         <loc>https://python.rysapp.com/exceptions/</loc>
       </url>
       <url>
-        <loc>https://python.rysapp.com/exceptions/argument-checking/</loc>
-      </url>
-      <url>
         <loc>https://python.rysapp.com/exceptions/exercises/</loc>
       </url>
       <url>
-        <loc>https://python.rysapp.com/exceptions/fatal-errors/</loc>
-      </url>
-      <url>
         <loc>https://python.rysapp.com/exceptions/raising-exceptions/</loc>
-      </url>
-      <url>
-        <loc>https://python.rysapp.com/exceptions/raising/</loc>
       </url>
       <url>
         <loc>https://python.rysapp.com/exceptions/try-except/</loc>
@@ -95,6 +86,24 @@
       </url>
       <url>
         <loc>https://python.rysapp.com/sequences/tuples/</loc>
+      </url>
+      <url>
+        <loc>https://python.rysapp.com/stdlib/</loc>
+      </url>
+      <url>
+        <loc>https://python.rysapp.com/stdlib/command-line/</loc>
+      </url>
+      <url>
+        <loc>https://python.rysapp.com/stdlib/datetime/</loc>
+      </url>
+      <url>
+        <loc>https://python.rysapp.com/stdlib/exercises/</loc>
+      </url>
+      <url>
+        <loc>https://python.rysapp.com/stdlib/pathlib/</loc>
+      </url>
+      <url>
+        <loc>https://python.rysapp.com/stdlib/stdlib/</loc>
       </url>
       <url>
         <loc>https://python.rysapp.com/variables-and-data-types/</loc>
